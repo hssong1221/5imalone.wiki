@@ -7,3 +7,6 @@ Welcome to the 5-imalone wiki!
 멤버 링크
 
 [송현수의 깃허브 페이지] ( http://hssong1221.github.io )
+
+2016년 11월 16일
+오늘은 최종으로 
